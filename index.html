@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prueba de expresiones regulares</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="ejemplo.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="tema">JavaScript · RegExp</p>
+      <h1>Prueba de expresiones regulares</h1>
+      <p>Elige un patrón y escribe un texto para ver si coincide.</p>
+    </header>
+
+    <form novalidate>
+      <fieldset>
+        <legend>Patrón</legend>
+        <div class="opciones">
+          <label class="opcion">
+            <input type="radio" name="patron" value="digitos" checked>
+            <span>Solo dígitos <code></code></span>
+          </label>
+          <label class="opcion">
+            <input type="radio" name="patron" value="espacio">
+            <span>Contiene espacio en blanco <code></code></span>
+          </label>
+          <label class="opcion">
+            <input type="radio" name="patron" value="saludo">
+            <span>Contiene «hola» <code></code></span>
+          </label>
+        </div>
+      </fieldset>
+
+      <label class="etiqueta-texto" for="texto">Texto para probar</label>
+      <input id="texto" name="texto" type="text" placeholder="Ejemplo 12345" aria-describedby="sugerencia" autocomplete="off">
+      <p class="sugerencia" id="sugerencia"></p>
+
+      <button type="submit">Probar patrón</button>
+      <p id="resultado" role="status"></p>
+    </form>
+  </main>
+</body>
+</html>
